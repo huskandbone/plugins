@@ -1,0 +1,12 @@
+[
+  {
+    "name": "LE-C UI",
+    "internalName": "LECUI",
+    "repoJson": "https://raw.githubusercontent.com/huskandbone/lecui-builds/main/repo.json"
+  },
+  {
+    "name": "Yassify",
+    "internalName": "Yassify",
+    "repoJson": "https://raw.githubusercontent.com/huskandbone/Yassify/main/repo.json"
+  }
+]

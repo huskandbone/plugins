@@ -1,0 +1,51 @@
+name: Update repo.json
+
+# Gathers every plugin's own repo.json into this one every 30 minutes, and on demand
+# (Actions > Update repo.json > Run workflow) right after a plugin is published.
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - sources.json
+      - tools/build_repo_json.py
+      - .github/workflows/update.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-repo-json
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Build repo.json
+        run: python3 -I tools/build_repo_json.py
+
+      - name: Save it if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- repo.json; then
+            git add repo.json
+            git commit -q -m "repo.json: $(python3 -I -c 'import json;print(", ".join(e["Name"]+" "+e["AssemblyVersion"] for e in json.load(open("repo.json"))))')"
+            git push -q origin HEAD:main
+            exit 0
+          fi
+          # GitHub switches off a public repo's timed runs after 60 days without a commit.
+          # When nothing has changed for 50 days, a one-line date file keeps them going.
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt $(( 50 * 86400 )) ]; then
+            date -u +%Y-%m-%d > .github/last-checked
+            git add .github/last-checked
+            git commit -q -m "Still checking for updates"
+            git push -q origin HEAD:main
+          fi
