@@ -1,11 +1,12 @@
 name: Update repo.json
 
-# Gathers every plugin's own repo.json into this one every 30 minutes, and on demand
-# (Actions > Update repo.json > Run workflow) right after a plugin is published.
+# Gathers every plugin's own repo.json into this one every 15 minutes (GitHub often runs it later), and on
+# demand (Actions > Update repo.json > Run workflow) right after a plugin is published. Every download link is
+# pinned to the build its entry lists, so a late run only means an older version for a while, never a failed install.
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -28,6 +29,8 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Build repo.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 -I tools/build_repo_json.py
 
       - name: Save it if anything changed
