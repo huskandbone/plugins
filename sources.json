@@ -8,5 +8,10 @@
     "name": "Yassify",
     "internalName": "Yassify",
     "repoJson": "https://raw.githubusercontent.com/huskandbone/Yassify/main/repo.json"
+  },
+  {
+    "name": "Tailor",
+    "internalName": "Tailor",
+    "repoJson": "https://raw.githubusercontent.com/huskandbone/Tailor/main/repo.json"
   }
 ]

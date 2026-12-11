@@ -21,7 +21,8 @@ You need the game started through XIVLauncher, with Dalamud.
 | | Plugin | What it does |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/huskandbone/lecui-builds/main/icon.png" width="48" alt=""> | [**LE-C UI**](https://github.com/huskandbone/lecui-builds) | The game's whole HUD redone in a look of your choosing. Your UI is saved first, and your own settings go back every time you log out. |
-| <img src="https://raw.githubusercontent.com/huskandbone/Yassify/main/images/icon.png" width="48" alt=""> | [**Yassify**](https://github.com/huskandbone/Yassify) | Make your outfits jiggle like your YAS body does, and refit Neolithe pieces to your size. |
+| <img src="https://raw.githubusercontent.com/huskandbone/Tailor/main/images/icon.png" width="48" alt=""> | [**Tailor**](https://github.com/huskandbone/Tailor) | Change the gear you're wearing, live in game, and save it into the mod: YAS jiggle, refits, hair bones and physics, hats over your hair. Plus what makes you heavy for other players, and lighter textures. Everything is backed up first. |
+| <img src="https://raw.githubusercontent.com/huskandbone/Yassify/main/images/icon.png" width="48" alt=""> | [**Yassify**](https://github.com/huskandbone/Yassify) | Replaced by **Tailor**, which does everything Yassify did and more. Yassify gets no more updates. |
 
 More are on the way. They'll show up in the installer here on their own once they're out.
 
