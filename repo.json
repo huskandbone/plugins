@@ -34,8 +34,8 @@
     "Author": "Husk & Bone",
     "Name": "Yassify",
     "InternalName": "Yassify",
-    "AssemblyVersion": "0.1.8.0",
-    "Description": "Pick a piece you're wearing (from a Penumbra mod) and give it YAS jiggle copied from the YAS body you have on, with live sliders per area - butt, chest, belly, thighs and more. Choose how it fits: as made, hugging the skin (leggings, bodysuits) or flowy (skirts, dresses). Tops and bottoms made for one Neolithe shape can be refit to another (XS - L, Almond, Hazelnut, Macadamia, Pushup, Neobelly, Buff...). Everything shows on your character live; nothing is written until you press Save, and the old file is backed up first so you can put it back.",
+    "AssemblyVersion": "0.1.9.0",
+    "Description": "No longer updated: Tailor is its successor. It does everything Yassify does and a lot more, and installs from the same Husk & Bone link (raw.githubusercontent.com/huskandbone/plugins/main/repo.json). Pick a piece you're wearing (from a Penumbra mod) and give it YAS jiggle copied from the YAS body you have on, with live sliders per area - butt, chest, belly, thighs and more. Choose how it fits: as made, hugging the skin (leggings, bodysuits) or flowy (skirts, dresses). Tops and bottoms made for one Neolithe shape can be refit to another (XS - L, Almond, Hazelnut, Macadamia, Pushup, Neobelly, Buff...). Everything shows on your character live; nothing is written until you press Save, and the old file is backed up first so you can put it back.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Yassify",
     "Tags": [
@@ -47,15 +47,15 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/huskandbone/Yassify/main/images/icon.png",
-    "Punchline": "Make your outfits jiggle like your YAS body does - and refit Neolithe pieces to your size.",
+    "Punchline": "No longer updated: Tailor is its successor (same Husk & Bone link). Make your outfits jiggle like your YAS body does - and refit Neolithe pieces to your size.",
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Yassify/releases/download/v0.1.8/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Yassify/releases/download/v0.1.8/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Yassify/releases/download/v0.1.8/latest.zip",
-    "LastUpdate": 1796562998,
-    "Changelog": "Yassify has a new install link.\n\n- It's one link for every Husk & Bone plugin: `https://raw.githubusercontent.com/huskandbone/plugins/main/repo.json`\n- Already have Yassify? You don't need to do anything. The link you installed it from keeps working and keeps getting every update.\n- The first time you're in game after this update, a small window shows the link once, with a Copy button.\n- To find it again: the how-to (`/yassify help`) has it at the bottom, or type `/yassify link`.\n\nNothing else changes: jiggle, fits and refits are exactly as in 0.1.7."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Yassify/releases/download/v0.1.9/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Yassify/releases/download/v0.1.9/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Yassify/releases/download/v0.1.9/latest.zip",
+    "LastUpdate": 1797002307,
+    "Changelog": "Yassify is no longer updated. **Tailor** is its successor: it does everything Yassify does (YAS jiggle, the three fits,\nNeolithe refits, backups) and a lot more.\n\n- Install Tailor from the Husk & Bone link: `https://raw.githubusercontent.com/huskandbone/plugins/main/repo.json`\n  (already have that link? Tailor is in the installer already). Then switch Yassify off.\n- A small window says this once each time you play, until you press \"Don't show this again\". `/yassify tailor` brings\n  it back.\n- Yassify keeps working as it is if you'd rather keep it for now. Nothing else changes."
   },
   {
     "Author": "Husk & Bone",
