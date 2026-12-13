@@ -61,7 +61,7 @@
     "Author": "Husk & Bone",
     "Name": "Tailor",
     "InternalName": "Tailor",
-    "AssemblyVersion": "0.2.12.0",
+    "AssemblyVersion": "0.2.20.0",
     "Description": "Pick a piece you're wearing (from a Penumbra mod) and change it live on your character, then save it into the mod - the old file is backed up first and can be put back. Clothes: add YAS jiggle with sliders (per area and per part), choose how the cloth fits (As made, Tight, Soft), refit tops and bottoms to another body shape, move / turn / size / puff out any part, and fix clipping with brushes. Accessories: make piercings and earrings follow your face or ears, and add pieces from other mods to one. Hair: give hair with no bones a game hairstyle's skeleton and physics (or bones of its own), change how it moves, keep it off your body, pick what hides under hats, and make a hairstyle for another race. Hats: move and size them, flip the game's hat switches, grow a hat to fit your hair or tuck your hair under it. Pieces can be opened from any installed mod, on or off. Size: see which of your mods make you heavy for other players to download and draw, and make their textures lighter (backed up, and can be put back).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Tailor",
@@ -79,10 +79,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.12/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.12/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.12/latest.zip",
-    "LastUpdate": 1796999314,
-    "Changelog": "The first public release. Tailor takes over from Yassify: everything Yassify did is in it. The newest parts:\n\n- **Size tab:** every file your mods add to you, biggest first, mod by mod, with the reasons: what other players download\n  and draw when they see you. Emotes, effects and sounds your mods swap in count too.\n- **Lighter textures:** suggested smaller sizes (face, eyes, hair, ears and hats keep every texture; dye maps are never\n  touched), a before and after picture first, Undo, and Put everything back. Or turn a whole mod off and on again.\n- **Backups:** every save and every texture change, in a folder you can pick; the first backup of each file is always\n  kept; nothing is changed if the backup folder can't be reached.\n- **Simple / All options:** Tailor starts with the everyday controls; All options shows the rest.\n- **Refit between men's bodies:** TBSE, TBSE-X, W25 and Q25, every way round.\n- Windows dragged past the edge of the game's window no longer slow the game down.\n- A switch a mod already has (Show necklace or Show bracelet on a top, for example) is never replaced by one an older\n  Tailor left behind.\n- No more guide window; most things explain themselves when you hover over them."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.20/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.20/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.20/latest.zip",
+    "LastUpdate": 1797122333,
+    "Changelog": "- The brushes are on the Edits tab now, with Fix clipping first. Pick one and the body view opens, ready to use it.\n- The body view shows the piece as soon as you open it (it showed only your body until you changed something). On the Edits tab\n  the piece is drawn plain, with the part you picked in yellow."
   }
 ]
