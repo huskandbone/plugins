@@ -61,7 +61,7 @@
     "Author": "Husk & Bone",
     "Name": "Tailor",
     "InternalName": "Tailor",
-    "AssemblyVersion": "0.2.20.0",
+    "AssemblyVersion": "0.2.21.0",
     "Description": "Pick a piece you're wearing (from a Penumbra mod) and change it live on your character, then save it into the mod - the old file is backed up first and can be put back. Clothes: add YAS jiggle with sliders (per area and per part), choose how the cloth fits (As made, Tight, Soft), refit tops and bottoms to another body shape, move / turn / size / puff out any part, and fix clipping with brushes. Accessories: make piercings and earrings follow your face or ears, and add pieces from other mods to one. Hair: give hair with no bones a game hairstyle's skeleton and physics (or bones of its own), change how it moves, keep it off your body, pick what hides under hats, and make a hairstyle for another race. Hats: move and size them, flip the game's hat switches, grow a hat to fit your hair or tuck your hair under it. Pieces can be opened from any installed mod, on or off. Size: see which of your mods make you heavy for other players to download and draw, and make their textures lighter (backed up, and can be put back).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Tailor",
@@ -79,10 +79,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.20/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.20/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.20/latest.zip",
-    "LastUpdate": 1797122333,
-    "Changelog": "- The brushes are on the Edits tab now, with Fix clipping first. Pick one and the body view opens, ready to use it.\n- The body view shows the piece as soon as you open it (it showed only your body until you changed something). On the Edits tab\n  the piece is drawn plain, with the part you picked in yellow."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.21/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.21/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.21/latest.zip",
+    "LastUpdate": 1797442760,
+    "Changelog": "- Hair bones are remembered. Open a hair you gave bones to and they're back as you left them (the way you placed them, every\n  slider, your brush work), ready to change. Saving replaces them: a second Add hair bones no longer adds a second set, posed\n  locks no longer bend the hair twice, and Movement no longer changes physics that were already changed.\n- Untick Add hair bones and save to take Tailor's bones off a hair: it goes back to the skeleton it had before.\n- Hair given bones by an older Tailor: tick Add hair bones and it starts again from the hair without them."
   }
 ]
