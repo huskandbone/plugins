@@ -61,7 +61,7 @@
     "Author": "Husk & Bone",
     "Name": "Tailor",
     "InternalName": "Tailor",
-    "AssemblyVersion": "0.2.21.0",
+    "AssemblyVersion": "0.2.64.0",
     "Description": "Pick a piece you're wearing (from a Penumbra mod) and change it live on your character, then save it into the mod - the old file is backed up first and can be put back. Clothes: add YAS jiggle with sliders (per area and per part), choose how the cloth fits (As made, Tight, Soft), refit tops and bottoms to another body shape, move / turn / size / puff out any part, and fix clipping with brushes. Accessories: make piercings and earrings follow your face or ears, and add pieces from other mods to one. Hair: give hair with no bones a game hairstyle's skeleton and physics (or bones of its own), change how it moves, keep it off your body, pick what hides under hats, and make a hairstyle for another race. Hats: move and size them, flip the game's hat switches, grow a hat to fit your hair or tuck your hair under it. Pieces can be opened from any installed mod, on or off. Size: see which of your mods make you heavy for other players to download and draw, and make their textures lighter (backed up, and can be put back).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Tailor",
@@ -79,10 +79,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.21/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.21/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.21/latest.zip",
-    "LastUpdate": 1797442760,
-    "Changelog": "- Hair bones are remembered. Open a hair you gave bones to and they're back as you left them (the way you placed them, every\n  slider, your brush work), ready to change. Saving replaces them: a second Add hair bones no longer adds a second set, posed\n  locks no longer bend the hair twice, and Movement no longer changes physics that were already changed.\n- Untick Add hair bones and save to take Tailor's bones off a hair: it goes back to the skeleton it had before.\n- Hair given bones by an older Tailor: tick Add hair bones and it starts again from the hair without them."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.64/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.64/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.64/latest.zip",
+    "LastUpdate": 1797490538,
+    "Changelog": "Everything new since 0.2.21:\n\n- **Mashups:** a new Mashup tab for hair and clothes. Leave out any section of a piece (bangs, crown, sleeves, cuffs,\n  skirt...), or add sections from another mod - on or off, any slot - with a picture of what you're adding. Trim what you\n  add (front only, short pieces only), cut away single strands or bits, and move any section on its own. Save it as a new\n  mod: each save is a new version, and the mods you started from stay as they are.\n- **Fit onto:** added socks, leg warmers or sleeves fit onto what's under them - Over it or Into it - and move with it.\n  Off takes the fit away again.\n- **Weights from:** copy what a part moves with from your body, a piece you're wearing, or another part.\n- **Projects:** your work on a piece is kept as you go, even through a game restart. Open it again from Projects, and bring\n  back an earlier copy (one is kept before Clear and Reset too).\n- **Brushes:** the points a brush will touch glow before you press. Stronger Pull out / Pull in, edge choices (Softer,\n  Soft, Even, Point), quick keys ([ ] size, Ctrl+wheel strength, Ctrl+Z undo), and Select to make a bit its own part.\n- **Body view:** hide your body, hair, face or other clothes while you work, and fade or hide the other parts.\n- **Hair:** suggested bones per hair, a weights clean-up, Fix older pieces, front-only movement, short hair, and no seam\n  lines between strands that move and strands that don't. A changed skeleton now shows in game right away.\n- Smoother in game: Tailor's work moved off the game's frame (no more stutter every few seconds with its window open)."
   }
 ]
