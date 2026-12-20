@@ -61,7 +61,7 @@
     "Author": "Husk & Bone",
     "Name": "Tailor",
     "InternalName": "Tailor",
-    "AssemblyVersion": "0.2.91.0",
+    "AssemblyVersion": "0.2.93.0",
     "Description": "Pick a piece you're wearing (from a Penumbra mod) and change it live on your character, then save it into the mod - the old file is backed up first and can be put back. Clothes: add YAS jiggle with sliders (per area and per part), choose how the cloth fits (As made, Tight, Soft), refit tops and bottoms to another body shape, move / turn / size / puff out any part, and fix clipping with brushes. Accessories: make piercings and earrings follow your face or ears, and add pieces from other mods to one. Hair: give hair with no bones a game hairstyle's skeleton and physics (or bones of its own), change how it moves, keep it off your body, pick what hides under hats, and make a hairstyle for another race. Hats: move and size them, flip the game's hat switches, grow a hat to fit your hair or tuck your hair under it. Pieces can be opened from any installed mod, on or off. Size: see which of your mods make you heavy for other players to download and draw, and make their textures lighter (backed up, and can be put back).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Tailor",
@@ -79,10 +79,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.91/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.91/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.91/latest.zip",
-    "LastUpdate": 1797741994,
-    "Changelog": "- **Save into mod works on every hair again:** with Keep off my body or a movement change on, a hair whose bones Tailor couldn't\n  find wasn't saved at all. Your edits now always go in, and it tells you if the movement couldn't be changed.\n- **Hair that got its bones from an earlier Tailor save is recognised,** so its movement can be changed, and Held on a saved\n  mashup keeps the added hair's sway.\n- When a save can't be done yet, it says so in red.\n- **Your outfit keeps up by itself:** pieces you just put on, swapped onto another item or turned on in Penumbra show up without\n  pressing Refresh."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.93/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.93/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.93/latest.zip",
+    "LastUpdate": 1797807329,
+    "Changelog": "- **Held (large breasts):** a new choice for long hair. It's Held, and the hair hanging in front swings forward from beside your\n  ears, so it sits over your chest instead of going into it. The locks keep their shape; only their angle changes.\n- **Fit to my chest** swings it just far enough for your body as the game draws it: your bust slider and Customize+ count.\n  Or set it yourself with **Tilt forward**. Someone with a different bust size gets the best fit by doing it on their own character."
   }
 ]
