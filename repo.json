@@ -84,5 +84,42 @@
     "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
     "LastUpdate": 1798344088,
     "Changelog": "- **Neolithe piercings, one tick for each place:** the list goes the way the body itself switches them: collarbones top, collarbones bottom, chest, above\n  the navel, and so on. All of the hips are one row, and all of the back is one. One tick, one look and one switch in Penumbra for both sides, and *Move it*\n  moves them together. Each side still sits in the skin by itself. Old for new works the same way. Your own piercings stay single.\n- **Outfits from 0.4.0 to 0.4.3** open as they were. If only some pieces of a place are on, or they have different looks, the row says so, and *Make it one*\n  puts them all on in one look. Nothing changes until you press it.\n- **Room for piercings:** the game takes 10 materials for one outfit. A material that no part of the outfit uses now makes room when a piercing needs it.\n  When there's still no room, Tailor says how many the outfit uses, how many its piercings use, and which looks would fit."
+  },
+  {
+    "Author": "Husk & Bone",
+    "Name": "Encore",
+    "InternalName": "Encore",
+    "AssemblyVersion": "0.2.2.0",
+    "Description": "Encore shows your party's cooldowns: heals, mitigation, damage, 2-minute buffs and tank invulnerabilities, for all 21 jobs. Each move shows how long its effect has left, then how long until it's back.\n\nIt works by itself: no other program is needed. It sees the moves your party uses as the game shows them to you, and takes your own cooldowns straight from the game.\n\nOne box or a box for each section, as lines with names or as small icons with the timers on them. Drag a box to move it, its sides to size it, and lock it so clicks go through to the game. A made-up party shows you how it all looks while you set it up. Boxes fade when a game window opens over them. A voice can say a move as it's used (off unless you want it).\n\nIt starts simple and goes deep if you want it to: boxes of your own with just the moves you pick, colours, names and sounds for single moves, bar and icon styles, and named setups that go on by themselves for a job or a kind of duty, which you can share as text.\n\nEncore only shows: it never presses anything for you, and nothing it sees leaves your PC.\n\n/encore opens the settings, /encore lock locks or unlocks the boxes, /encore test shows the made-up party.\n\nThis is an early build.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "cooldown",
+      "cooldowns",
+      "timer",
+      "timers",
+      "party",
+      "mitigation",
+      "raid",
+      "buffs"
+    ],
+    "CategoryTags": [
+      "UI"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Your party's cooldowns in small boxes on your screen: what's ready, what's running, and when the rest are back.",
+    "Changelog": "The first build.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/huskandbone/encore-builds",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/encore-builds/f631c7ac2cb61e97bca569d6628758c7384a9abe/latest.zip?v=0.2.2.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/encore-builds/f631c7ac2cb61e97bca569d6628758c7384a9abe/latest.zip?v=0.2.2.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/encore-builds/f631c7ac2cb61e97bca569d6628758c7384a9abe/latest.zip?v=0.2.2.0",
+    "IconUrl": "https://raw.githubusercontent.com/huskandbone/encore-builds/main/icon.png",
+    "LastUpdate": 1798346686,
+    "IsHide": false,
+    "IsTestingExclusive": false
   }
 ]

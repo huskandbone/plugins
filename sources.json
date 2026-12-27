@@ -13,5 +13,10 @@
     "name": "Tailor",
     "internalName": "Tailor",
     "repoJson": "https://raw.githubusercontent.com/huskandbone/Tailor/main/repo.json"
+  },
+  {
+    "name": "Encore",
+    "internalName": "Encore",
+    "repoJson": "https://raw.githubusercontent.com/huskandbone/encore-builds/main/repo.json"
   }
 ]
