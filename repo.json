@@ -3,7 +3,7 @@
     "Author": "Husk & Bone",
     "Name": "LE-C UI",
     "InternalName": "LECUI",
-    "AssemblyVersion": "0.3.178.0",
+    "AssemblyVersion": "0.3.183.0",
     "Description": "LE-C UI redraws the game's HUD in a look of your choosing. There are 12 looks: Usual, Cute, Edgy, Vintage, Blossom, Dreamy, Bare, Retro, Storybook, Comic, Neon and Glossy. Each one takes your own colours, fonts and little drawings.\n\n• Every piece has its own switch: chat box, party list, duty list, job gauges, HP and MP, target and focus target, cast bar, statuses, enemy list, limit gauge and experience bar. Switch one off and the game's own is back exactly where it was.\n• The rest of the game's UI matches: hotbars, minimap, menus, tooltips, windows and chat bubbles.\n• Chat: your own tabs and colours, clickable links, copy any line, saved tells and a tells window.\n• Party list: HP and MP, statuses, raises, cleanses and ready checks. Click to target; works with mouseover macros.\n• Optional: names and bars over heads in your look, Peekaboo (who's targeting you), treasure map flags and a gear repair reminder.\n• Your UI is backed up first: every character's HUD layouts, hotbars, keybinds and macros, dated and never deleted. To remove LE-C UI, run /lecui uninstall first.\n\n/lecui opens the settings. /lecui place moves and sizes every piece.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,11 +22,11 @@
     "Punchline": "The game's HUD drawn again in your look: chat, party list, duty list, job gauges, target and the rest, in one of 12 looks.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/huskandbone/lecui-builds",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/lecui-builds/ab5eb78d9fd20f5d8a10c4f8f250f1f3441b9901/latest.zip?v=0.3.178.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/lecui-builds/ab5eb78d9fd20f5d8a10c4f8f250f1f3441b9901/latest.zip?v=0.3.178.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/lecui-builds/ab5eb78d9fd20f5d8a10c4f8f250f1f3441b9901/latest.zip?v=0.3.178.0",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/lecui-builds/659af0bdd3d16e3b3d34ace866f3dcaa6eb6a254/latest.zip?v=0.3.183.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/lecui-builds/659af0bdd3d16e3b3d34ace866f3dcaa6eb6a254/latest.zip?v=0.3.183.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/lecui-builds/659af0bdd3d16e3b3d34ace866f3dcaa6eb6a254/latest.zip?v=0.3.183.0",
     "IconUrl": "https://raw.githubusercontent.com/huskandbone/lecui-builds/main/icon.png",
-    "LastUpdate": 1797549596,
+    "LastUpdate": 1798343497,
     "IsHide": false,
     "IsTestingExclusive": false
   },
@@ -61,7 +61,7 @@
     "Author": "Husk & Bone",
     "Name": "Tailor",
     "InternalName": "Tailor",
-    "AssemblyVersion": "0.2.94.0",
+    "AssemblyVersion": "0.4.4.0",
     "Description": "Pick a piece you're wearing (from a Penumbra mod) and change it live on your character, then save it into the mod - the old file is backed up first and can be put back. Clothes: add YAS jiggle with sliders (per area and per part), choose how the cloth fits (As made, Tight, Soft), refit tops and bottoms to another body shape, move / turn / size / puff out any part, and fix clipping with brushes. Accessories: make piercings and earrings follow your face or ears, and add pieces from other mods to one. Hair: give hair with no bones a game hairstyle's skeleton and physics (or bones of its own), change how it moves, keep it off your body, pick what hides under hats, and make a hairstyle for another race. Hats: move and size them, flip the game's hat switches, grow a hat to fit your hair or tuck your hair under it. Pieces can be opened from any installed mod, on or off. Size: see which of your mods make you heavy for other players to download and draw, and make their textures lighter (backed up, and can be put back).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Tailor",
@@ -79,10 +79,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.2.94/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.2.94/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.2.94/latest.zip",
-    "LastUpdate": 1797818588,
-    "Changelog": "- **Refit on accessories:** an accessory that's really clothing (a top or jacket on the bracelet or necklace slot) gets the\n  Refit tab, using your body's chest or legs shapes, whichever it lies on. Necklaces refit with your chest shapes. A plain\n  earring or ring says there's nothing to fit it to."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
+    "LastUpdate": 1798344088,
+    "Changelog": "- **Neolithe piercings, one tick for each place:** the list goes the way the body itself switches them: collarbones top, collarbones bottom, chest, above\n  the navel, and so on. All of the hips are one row, and all of the back is one. One tick, one look and one switch in Penumbra for both sides, and *Move it*\n  moves them together. Each side still sits in the skin by itself. Old for new works the same way. Your own piercings stay single.\n- **Outfits from 0.4.0 to 0.4.3** open as they were. If only some pieces of a place are on, or they have different looks, the row says so, and *Make it one*\n  puts them all on in one look. Nothing changes until you press it.\n- **Room for piercings:** the game takes 10 materials for one outfit. A material that no part of the outfit uses now makes room when a piercing needs it.\n  When there's still no room, Tailor says how many the outfit uses, how many its piercings use, and which looks would fit."
   }
 ]
