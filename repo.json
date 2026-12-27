@@ -126,7 +126,7 @@
     "Author": "Husk & Bone",
     "Name": "Vanity",
     "InternalName": "Vanity",
-    "AssemblyVersion": "0.2.14.0",
+    "AssemblyVersion": "0.2.15.0",
     "Description": "Each character has a base look and any number of outfits under it. An outfit remembers its clothes (by the mod's name), dyes, colour wheel, body profile and the mod options it wants, and puts all of it on in one click. Your Penumbra collections' own settings are never changed. Works through Penumbra and Glamourer, which both need to be on. /vanity opens it, /vanity quick opens the quick panel.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -144,11 +144,11 @@
     "Punchline": "Characters, outfits and sculpt options in one place.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/huskandbone/vanity-builds",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/vanity-builds/5f93af4e09c22f01d2732f52df92b5dcf8a9066f/latest.zip?v=0.2.14.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/vanity-builds/5f93af4e09c22f01d2732f52df92b5dcf8a9066f/latest.zip?v=0.2.14.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/vanity-builds/5f93af4e09c22f01d2732f52df92b5dcf8a9066f/latest.zip?v=0.2.14.0",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/vanity-builds/73b110e9a770dbf2a36301297159f63d6d833c7b/latest.zip?v=0.2.15.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/vanity-builds/73b110e9a770dbf2a36301297159f63d6d833c7b/latest.zip?v=0.2.15.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/vanity-builds/73b110e9a770dbf2a36301297159f63d6d833c7b/latest.zip?v=0.2.15.0",
     "IconUrl": "https://raw.githubusercontent.com/huskandbone/vanity-builds/main/icon.png",
-    "LastUpdate": 1798350783,
+    "LastUpdate": 1798353999,
     "IsHide": false,
     "IsTestingExclusive": false
   }
