@@ -25,6 +25,7 @@ You need the game started through XIVLauncher, with Dalamud.
 | <img src="https://raw.githubusercontent.com/huskandbone/Yassify/main/images/icon.png" width="48" alt=""> | [**Yassify**](https://github.com/huskandbone/Yassify) | Replaced by **Tailor**, which does everything Yassify did and more. Yassify gets no more updates. |
 | <img src="https://raw.githubusercontent.com/huskandbone/encore-builds/main/icon.png" width="48" alt=""> | [**Encore**](https://github.com/huskandbone/encore-builds) | Your party's cooldowns in small boxes on your screen: what's ready, what's running, and when the rest are back. For all 21 jobs. An early build. |
 | <img src="https://raw.githubusercontent.com/huskandbone/vanity-builds/main/icon.png" width="48" alt=""> | [**Vanity**](https://github.com/huskandbone/vanity-builds) | Your characters and their outfits in one place. Each outfit remembers its clothes, dyes and mod options, and one click puts it all on. Needs Penumbra and Glamourer. An early build. |
+| <img src="https://raw.githubusercontent.com/huskandbone/stepstool-builds/main/icon.png" width="48" alt=""> | [**Step Stool**](https://github.com/huskandbone/stepstool-builds) | Bring out a step stool, climb on it, and finally be tall. Three sizes, six looks, and your own idles and dances keep playing on top. Needs Penumbra, SimpleHeels and the Plush Cushion minion. |
 
 More are on the way. They'll show up in the installer here on their own once they're out.
 
