@@ -156,7 +156,7 @@
     "Author": "Husk & Bone",
     "Name": "Step Stool",
     "InternalName": "StepStool",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.1.0.0",
     "Description": "THIS IS A JOKE. It exists to make fun of people who take the height thing way too seriously. The height meta has gotten ridiculous, and girls standing on little boxes to keep up with it is silly and infantilizing. So if you need to be tall that badly, here: get a step stool.\n\nPull it out, climb it, and stand up there in your own idles, poses and dances. Three sizes: 14, 33 or 47 inches taller. Six looks, from painted roses to brushed metal. Climb down, wander off, climb back on.\n\nThe stool is a Penumbra mod, and the window installs it for you on one click. You also need SimpleHeels, which does the lifting, and the Plush Cushion minion, which becomes the stool. The emotes Stagger and Upset become the climb while the mod is on. People you sync mods with see the stool, the climb and your height.\n\nFor women and men of every race except Lalafell, who can use the stool but have no climbing animation yet.\n\n/stool opens the window; /stool up, back, down and away work from chat and macros. The window follows LE-C UI's look when LE-C UI is installed, or has the same looks of its own.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -178,14 +178,14 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "A joke plugin that makes fun of the height meta. Need to be tall that badly? Get a step stool.",
-    "Changelog": "The description now says very clearly what the joke is. Nothing else changed.",
+    "Changelog": "There's a sticker under the top step now. Press \"Update the stool\" in the window to get it.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/huskandbone/stepstool-builds",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/a2571efffddbaeca72a85a90a9f9e8dd8c6bd770/latest.zip?v=1.0.1.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/a2571efffddbaeca72a85a90a9f9e8dd8c6bd770/latest.zip?v=1.0.1.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/a2571efffddbaeca72a85a90a9f9e8dd8c6bd770/latest.zip?v=1.0.1.0",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/e52a1e657c3f4e930f79bfad056030ee876bc85f/latest.zip?v=1.1.0.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/e52a1e657c3f4e930f79bfad056030ee876bc85f/latest.zip?v=1.1.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/e52a1e657c3f4e930f79bfad056030ee876bc85f/latest.zip?v=1.1.0.0",
     "IconUrl": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/main/icon.png",
-    "LastUpdate": 1798490526,
+    "LastUpdate": 1798491303,
     "IsHide": false,
     "IsTestingExclusive": false
   }
