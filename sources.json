@@ -23,5 +23,10 @@
     "name": "Vanity",
     "internalName": "Vanity",
     "repoJson": "https://raw.githubusercontent.com/huskandbone/vanity-builds/main/repo.json"
+  },
+  {
+    "name": "Step Stool",
+    "internalName": "StepStool",
+    "repoJson": "https://raw.githubusercontent.com/huskandbone/stepstool-builds/main/repo.json"
   }
 ]
