@@ -61,7 +61,7 @@
     "Author": "Husk & Bone",
     "Name": "Tailor",
     "InternalName": "Tailor",
-    "AssemblyVersion": "0.4.4.0",
+    "AssemblyVersion": "0.4.5.0",
     "Description": "Pick a piece you're wearing (from a Penumbra mod) and change it live on your character, then save it into the mod - the old file is backed up first and can be put back. Clothes: add YAS jiggle with sliders (per area and per part), choose how the cloth fits (As made, Tight, Soft), refit tops and bottoms to another body shape, move / turn / size / puff out any part, and fix clipping with brushes. Accessories: make piercings and earrings follow your face or ears, and add pieces from other mods to one. Hair: give hair with no bones a game hairstyle's skeleton and physics (or bones of its own), change how it moves, keep it off your body, pick what hides under hats, and make a hairstyle for another race. Hats: move and size them, flip the game's hat switches, grow a hat to fit your hair or tuck your hair under it. Pieces can be opened from any installed mod, on or off. Size: see which of your mods make you heavy for other players to download and draw, and make their textures lighter (backed up, and can be put back).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/huskandbone/Tailor",
@@ -79,11 +79,11 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.4.4/latest.zip",
-    "LastUpdate": 1798344088,
-    "Changelog": "- **Neolithe piercings, one tick for each place:** the list goes the way the body itself switches them: collarbones top, collarbones bottom, chest, above\n  the navel, and so on. All of the hips are one row, and all of the back is one. One tick, one look and one switch in Penumbra for both sides, and *Move it*\n  moves them together. Each side still sits in the skin by itself. Old for new works the same way. Your own piercings stay single.\n- **Outfits from 0.4.0 to 0.4.3** open as they were. If only some pieces of a place are on, or they have different looks, the row says so, and *Make it one*\n  puts them all on in one look. Nothing changes until you press it.\n- **Room for piercings:** the game takes 10 materials for one outfit. A material that no part of the outfit uses now makes room when a piercing needs it.\n  When there's still no room, Tailor says how many the outfit uses, how many its piercings use, and which looks would fit."
+    "DownloadLinkInstall": "https://github.com/huskandbone/Tailor/releases/download/v0.4.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/huskandbone/Tailor/releases/download/v0.4.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/huskandbone/Tailor/releases/download/v0.4.5/latest.zip",
+    "LastUpdate": 1798779775,
+    "Changelog": "- **Belly button dangles stay out of the skin:** a dangle now moves with the skin right behind it, all the way down. Before, all of it moved as the belly\n  button does, and the lower end went into the belly as soon as the waist bent, long ones most of all. Where a top ends at the waist, it goes on as the\n  skin above it does. Your own hanging pieces get the same.\n- **Dangles you put on before:** open the outfit in Tailor and save it once."
   },
   {
     "Author": "Husk & Bone",
